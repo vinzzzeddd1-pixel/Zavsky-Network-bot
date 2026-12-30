@@ -1,2 +1,0 @@
-# Zavsky-Network-bot
-alvskyera🤺
